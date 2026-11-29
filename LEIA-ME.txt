@@ -1,0 +1,46 @@
+SITE LIIH FIORE
+==============
+
+O que tem nesta pasta
+- index.html  -> a página do site
+- img/        -> fotos, logos e miniaturas
+- vid/        -> vídeos e capas dos vídeos
+
+Mantenha os três juntos, nessa mesma organização. O index.html procura
+as fotos em img/ e os vídeos em vid/.
+
+
+1) Antes de subir: coloque seu WhatsApp e Instagram
+---------------------------------------------------
+Abra o index.html em um editor de texto (Bloco de Notas, TextEdit ou VS Code)
+e procure esta linha (linha 419):
+
+    const CONTATO = { whatsapp: '', instagram: '' };
+
+Preencha assim, com o número só em dígitos (55 + DDD + número) e o @ sem a arroba:
+
+    const CONTATO = { whatsapp: '5511999999999', instagram: 'liihfiore' };
+
+Salve o arquivo. Todos os botões "Encomendar" passam a abrir o seu WhatsApp
+com a mensagem pronta.
+
+
+2) Como colocar no ar (opções gratuitas)
+-----------------------------------------
+Netlify Drop (o mais fácil)
+- Acesse app.netlify.com/drop
+- Arraste a pasta inteira do site para a página
+- Pronto: ele gera um link. Criando uma conta grátis, dá para trocar o nome
+  do link e depois ligar um domínio próprio (ex.: liihfiore.com.br)
+
+GitHub Pages
+- Crie um repositório, envie os arquivos (index.html, img e vid)
+- Em Settings > Pages, escolha a branch principal
+
+Hospedagem paga (Hostinger, Locaweb, HostGator etc.)
+- No gerenciador de arquivos, envie tudo para a pasta public_html
+
+
+3) Testar no computador
+-----------------------
+Dá para abrir o index.html direto no navegador com dois cliques.
